@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="The parkrun Germany digital assets pool — der digitale Asset-Pool von parkrun Deutschland.">
   <title>parkrun Germany / Digital assets pool</title>
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&amp;family=Spectral:wght@400;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="theme.css">
 </head>
@@ -21,7 +22,6 @@
       <a href="#library"><span data-en="Library" data-de="Bibliothek">Library</span></a>
       <a href="#about"><span data-en="About" data-de="Über den Pool">About</span></a>
       <button class="lang-toggle" id="language" type="button" aria-label="Switch language">DE</button>
-      <a class="nav-pill" href="parkrun Digital assets pool.pdf" download><span data-en="Download PDF" data-de="PDF herunterladen">Download PDF</span> <span>↗</span></a>
     </nav>
   </header>
 
@@ -36,7 +36,7 @@
           <a class="text-link" id="parkrun-link" href="https://www.parkrun.com.de/" target="_blank" rel="noopener">parkrun.com.de ↗</a>
         </div>
         <a class="qr-card" href="https://parkrundigitalassetspool.github.io/" aria-label="Open the parkrun digital assets pool website">
-          <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=8&color=202a29&bgcolor=f5f1e8&data=https%3A%2F%2Fparkrundigitalassetspool.github.io%2F" alt="QR code linking to the parkrun digital assets pool website">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=8&color=2b233d&bgcolor=f2f2f2&data=https%3A%2F%2Fparkrundigitalassetspool.github.io%2F" alt="QR code linking to the parkrun digital assets pool website">
         </a>
       </div>
     </section>
@@ -44,7 +44,7 @@
     <section class="library" id="library" aria-labelledby="library-title">
       <div class="section-head">
         <div><p class="eyebrow">01 / collection index</p><h2 id="library-title"><span data-en="Browse the pool" data-de="Pool durchsuchen">Browse the pool</span></h2></div>
-        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Filter folders…" data-placeholder-en="Filter folders…" data-placeholder-de="Ordner filtern…" aria-label="Filter folders"></label>
+        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Filter assets…" data-placeholder-en="Filter assets…" data-placeholder-de="Assets filtern…" aria-label="Filter assets" data-label-en="Filter assets" data-label-de="Assets filtern"></label>
       </div>
       <div class="groups" id="asset-grid">
         <section class="asset-group">
@@ -74,19 +74,35 @@
         <a class="asset-card" href="https://drive.google.com/drive/folders/1Algg_1XXRsRX8tf5a16nsj5oVlE5I85I?usp=sharing" target="_blank" rel="noopener"><span class="number">12</span><span class="card-title" data-en="Anleitungen & Leitfäden | Guides & manuals" data-de="Anleitungen & Leitfäden | Guides & manuals">Anleitungen & Leitfäden | Guides & manuals</span><span class="card-link">Open Drive folder ↗</span></a>
           </div>
         </section>
+        <section class="asset-group knowledge-group">
+          <h3 data-en="Knowledge" data-de="Knowledge">Knowledge</h3>
+          <div class="grid group-grid">
+        <a class="asset-card" href="https://drive.google.com/drive/folders/1vLPCa6nNy5byIIicph4ZIA6dbuENQh0L?usp=drive_link" target="_blank" rel="noopener"><span class="number">13</span><span class="card-title" data-en="Social Media Stammtische 2026 | Social Media Meetups 2026" data-de="Social Media Stammtische 2026 | Social Media Meetups 2026">Social Media Stammtische 2026</span><span class="card-link">Open Drive folder ↗</span></a>
+          </div>
+        </section>
         <section class="asset-group extra-group">
           <h3 data-en="Weitere Assets | more assets" data-de="Weitere Assets | more assets">Weitere Assets | more assets</h3>
           <div class="grid group-grid">
-        <a class="asset-card" href="https://drive.google.com/drive/folders/1SQgtMJp8s8bDK8jtUDKmZ1DJ_hOaKXrU" target="_blank" rel="noopener"><span class="number">13</span><span class="card-title" data-en="Weitere Assets | more assets" data-de="Weitere Assets | more assets">Weitere Assets | more assets</span><span class="card-link">Open Drive folder ↗</span></a>
+        <a class="asset-card" href="https://drive.google.com/drive/folders/1SQgtMJp8s8bDK8jtUDKmZ1DJ_hOaKXrU" target="_blank" rel="noopener"><span class="number">14</span><span class="card-title" data-en="Weitere Assets | more assets" data-de="Weitere Assets | more assets">Weitere Assets | more assets</span><span class="card-link">Open Drive folder ↗</span></a>
+          </div>
+        </section>
+        <section class="asset-group inspiration-group" id="inspiration" aria-labelledby="inspiration-title">
+          <h3 id="inspiration-title">Inspiration</h3>
+          <div class="inspiration-content">
+            <p data-en="Explore Canva designs shared by the parkrun community." data-de="Entdecke Canva-Designs aus der parkrun-Community.">Explore Canva designs shared by the parkrun community.</p>
+            <p><a class="text-link" href="https://docs.google.com/spreadsheets/d/1XsDamfL07EBq4zfZMLqP_AIGGUTn1PE-NvUebYzlMAw/edit?gid=0#gid=0" target="_blank" rel="noopener noreferrer" data-en="Submit your design here ↗" data-de="Hier könnt ihr euer Design einreichen ↗">Submit your design here ↗</a></p>
+            <p id="inspiration-status" role="status" data-en="Inspiration designs could not be loaded." data-de="Die Inspirationen konnten nicht geladen werden.">Inspiration designs could not be loaded.</p>
+            <div class="inspiration-grid" id="inspiration-grid"></div>
           </div>
         </section>
       </div>
-      <p class="empty" id="empty">No folders match that search.</p>
+      <p class="empty" id="empty" data-en="No assets match that search." data-de="Keine Assets entsprechen dieser Suche.">No assets match that search.</p>
     </section>
 
     <section class="about" id="about"><p class="eyebrow">02 / keep moving</p><div><h2><span data-en="Built for the" data-de="Für die">Built for the</span><br><em data-en="parkrun community." data-de="parkrun-Community.">parkrun community.</em></h2><p data-en="This collection brings the source folders from the original digital assets pool into one simple, shareable home. Open a folder to access the files in Google Drive." data-de="Diese Sammlung bündelt die Ordner aus dem ursprünglichen digitalen Asset-Pool an einem einfachen, teilbaren Ort. Öffne einen Ordner, um die Dateien in Google Drive aufzurufen.">This collection brings the source folders from the original digital assets pool into one simple, shareable home. Open a folder to access the files in Google Drive.</p></div><span class="big-arrow">↘</span></section>
   </main>
-  <footer><span>© parkrun digital assets pool</span><span>@parkrundigitalassetspool</span><a href="parkrun Digital assets pool.pdf" download><span data-en="Source PDF ↓" data-de="Original-PDF ↓">Source PDF ↓</span></a></footer>
+  <footer><span>© parkrun digital assets pool</span><span>@parkrundigitalassetspool</span></footer>
+  <script src="inspiration-data.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
